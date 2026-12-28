@@ -1,9 +1,16 @@
-# Crack_Sight
-CrackSight classifies electroluminescence (EL) images of solar cells as Good or Defective using a PyTorch ResNet18, with MLflow experiment tracking, Optuna tuning, heatmap explanations and a web app.
+# ☀️ CrackSight
+
+A solar panel can look perfectly fine and still have damaged cells inside.
+CrackSight looks at an electroluminescence (EL) image of a cell and tells you whether it is **Good** or **Defective**.
+
+**Live app:** _link coming_
+
+## How it works
+EL image → resize to 224x224 → ResNet18 → Good / Defective + confidence
 
 ## Dataset
-We use the [ELPV dataset](https://github.com/zae-bayern/elpv-dataset): 2,624 grayscale EL images of solar cells.
-Cells with a defect probability above 0.5 are labelled Defective, the rest Good.
+[ELPV](https://github.com/zae-bayern/elpv-dataset): 2,624 grayscale images of solar cells.
+A defect probability above 0.5 counts as Defective.
 
 | Split | Images |
 |---|---|
@@ -11,8 +18,27 @@ Cells with a defect probability above 0.5 are labelled Defective, the rest Good.
 | Validation | 394 |
 | Test | 394 |
 
-Images are resized to 224x224. Random flips are applied to training images only.
+## Built with
+PyTorch · Optuna · MLflow · Streamlit
 
-## Run the data loader
-    git clone https://github.com/zae-bayern/elpv-dataset
-    python -c "from data import get_loaders; get_loaders()"
+## Results
+| Accuracy | Precision | Recall | F1 |
+|---|---|---|---|
+| – | – | – | – |
+
+## Run it
+    git clone https://github.com/malaikahanif35-star/Crack_Sight.git
+    cd Crack_Sight
+    pip install -r requirements.txt
+    streamlit run app.py
+
+## Limitations
+Works only on EL images of single cells, not normal phone photos.
+A technician should confirm the result.
+
+## Team
+- Ayma: Data
+- _name_: Model
+- _name_: Optuna and MLflow
+- _name_: Web app
+- _name_: Testing
