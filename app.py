@@ -9,10 +9,16 @@ st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap');
 :root { --night:#0d1b33; --sun:#f5b323; --ink:#14213d; --muted:#5b6780; --line:#d9e0ec; }
-.stApp { background:#eef2f8; color:var(--ink); }
+.stApp { color:var(--ink); background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cg fill='none' stroke='%231f4477' stroke-opacity='.13' stroke-width='2'%3E%3Cpath d='M18 8H72L82 18V72L72 82H18L8 72V18Z'/%3E%3Cpath d='M8 33H82M8 57H82'/%3E%3C/g%3E%3C/svg%3E"),
+    radial-gradient(circle at 90% 0%, #ffd56b 0, rgba(255,213,107,0) 45%),
+    linear-gradient(160deg, #fff4d9 0%, #e8f0fb 45%, #c9d9f2 100%);
+  background-attachment:fixed; }
 .stApp, .stApp p, .stApp h2, .stApp h3, .stApp button { font-family:'Sora',sans-serif; }
 header[data-testid="stHeader"] { background:transparent; }
-.block-container { max-width:820px; padding-top:3.5rem; }
+.block-container { max-width:820px; margin-top:3.5rem; margin-bottom:2rem;
+  padding:1.5rem 1.8rem 2rem; background:rgba(255,255,255,.9); border-radius:26px;
+  box-shadow:0 18px 45px rgba(31,68,119,.18); }
 .hero { border-radius:20px; padding:38px 30px 34px; text-align:center; margin-bottom:8px;
   background:
     linear-gradient(rgba(255,255,255,.07) 2px, transparent 2px) 0 0/100% 46px,
