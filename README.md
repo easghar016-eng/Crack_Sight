@@ -50,7 +50,7 @@ A technician should confirm the result.
 
 ## Team
 - Ayma: Data
-- Abeeha: Model
+- AbihaYounas: Model
 - _name_: Optuna and MLflow
 - _name_: Web app
 - _name_: Testing
