@@ -223,11 +223,11 @@ By automating the initial identification of defective cells, the system can help
 
 | Team Member | Responsibility |
 |---|---|
-| Ayma | Data Preparation & Dataset Handling |
-| Abiha Younas | Model Development |
-| [Team Member Name] | Hyperparameter Optimisation & MLflow |
-| [Team Member Name] | Streamlit Web Application |
-| [Team Member Name] | Testing & Evaluation |
+| Ayma |
+| Abiha Younas | 
+| Areeba Nasir |
+| Eman Asghar |
+| Malaika Hanif |
 
 ## 🎓 Academic Information
 
